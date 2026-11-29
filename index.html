@@ -408,6 +408,34 @@ function App() {
   );
 }</code></pre>
         </article>
+
+        <article class="day-card">
+          <h3>22 July 2026 — Mini-Project Architecture &amp; Component Setup</h3>
+          <p><span class="label">Summary:</span> Designed the component hierarchy (<code>Navbar</code>, <code>SearchBar</code>, <code>ItemCard</code>, <code>Footer</code>) for the capstone React mini-project, organized modular CSS stylesheets, and connected local JSON and REST API data sources.</p>
+          <pre><code>function AppLayout({ children }) {
+  return (
+    &lt;div className="app-shell"&gt;
+      &lt;Navbar /&gt;
+      &lt;main className="content"&gt;{children}&lt;/main&gt;
+      &lt;Footer /&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>23 July 2026 — Interactive Filtering, State Debugging &amp; Responsive Polish</h3>
+          <p><span class="label">Summary:</span> Implemented real-time search filtering, category filter tabs, loading/empty UI states, and responsive grid layouts across desktop and mobile viewports. Debugged state updates and prop flows using React Developer Tools.</p>
+          <pre><code>const filteredItems = items.filter((item) =&gt;
+  item.title.toLowerCase().includes(searchQuery.toLowerCase())
+);</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>24 July 2026 — Version Control, GitHub Pages Deployment &amp; Viva</h3>
+          <p><span class="label">Summary:</span> Pushed clean, documented source code to GitHub, configured production build deployment for GitHub Pages (<code>npm run build</code>), and presented the completed project during the final evaluation at A2IT InternEdge, Mohali.</p>
+          <p><span class="label">Practical Output:</span> Published the live project repository and completed final training viva evaluation.</p>
+        </article>
       </section>
     </main>
   </div>
