@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industrial Training Daily Diary — A2IT InternEdge (June–July 2026)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+      --code-bg: #0f172a;
+      --code-text: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header.page-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    header.page-header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.85rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .week-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .week-title {
+      font-size: 1.35rem;
+      color: var(--accent);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    article.day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .day-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .day-card p {
+      margin: 0.45rem 0;
+      color: var(--text);
+    }
+
+    .label {
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    pre {
+      background: var(--code-bg);
+      color: var(--code-text);
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      margin: 0.75rem 0 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      article.day-card, header.page-header {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <h1>Industrial Training Daily Diary</h1>
+      <p class="meta">
+        <strong>Organization:</strong> A2IT InternEdge, Mohali &nbsp;|&nbsp;
+        <strong>Domain:</strong> Frontend Web Development (HTML5, CSS3, JavaScript ES6+, React.js) &nbsp;|&nbsp;
+        <strong>Duration:</strong> 24 June 2026 – 24 July 2026
+      </p>
+    </header>
+
+    <main>
+      <!-- WEEK 1 -->
+      <section class="week-section">
+        <h2 class="week-title">Week 1: Web Architecture &amp; HTML5 Foundations</h2>
+
+        <article class="day-card">
+          <h3>24 June 2026 — Orientation &amp; Web Architecture</h3>
+          <p><span class="label">Summary:</span> Attended program orientation at A2IT InternEdge, Mohali. Covered client-server communication, HTTP/HTTPS request-response cycles, DNS resolution, and how browsers parse HTML/CSS into the DOM and CSSOM. Configured VS Code with Live Server, Prettier, and Emmet snippets.</p>
+          <p><span class="label">Practical Output:</span> Initialized the workspace folder structure (<code>index.html</code>, <code>styles/</code>, <code>scripts/</code>) and verified live browser reloading.</p>
+        </article>
+
+        <article class="day-card">
+          <h3>25 June 2026 — HTML5 Document Structure &amp; Core Tags</h3>
+          <p><span class="label">Summary:</span> Learned standard HTML5 boilerplate (<code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;body&gt;</code>), typographic hierarchy (<code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>), relative vs. absolute hyperlinks (<code>&lt;a&gt;</code>), and responsive image attributes (<code>alt</code>, <code>loading="lazy"</code>).</p>
+          <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+  &lt;title&gt;HTML Basics&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Web Development Training Log&lt;/h1&gt;
+  &lt;p&gt;Building structured documents with &lt;strong&gt;HTML5&lt;/strong&gt;.&lt;/p&gt;
+  &lt;a href="https://developer.mozilla.org" target="_blank" rel="noopener"&gt;MDN Docs&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>26 June 2026 — Lists &amp; Structured Data Tables</h3>
+          <p><span class="label">Summary:</span> Implemented ordered (<code>&lt;ol&gt;</code>), unordered (<code>&lt;ul&gt;</code>), and description (<code>&lt;dl&gt;</code>) lists for nested navigation menus. Built accessible data tables using <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, and merged cells via <code>rowspan</code> and <code>colspan</code>.</p>
+          <pre><code>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Module&lt;/th&gt;
+      &lt;th colspan="2"&gt;Schedule &amp;amp; Status&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;HTML5&lt;/td&gt;
+      &lt;td&gt;Week 1&lt;/td&gt;
+      &lt;td&gt;Completed&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>29 June 2026 — Interactive HTML5 Forms &amp; Built-in Validation</h3>
+          <p><span class="label">Summary:</span> Built user input forms using <code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code> (<code>text</code>, <code>email</code>, <code>password</code>, <code>date</code>, <code>radio</code>, <code>checkbox</code>), <code>&lt;select&gt;</code>, and <code>&lt;textarea&gt;</code>. Applied native HTML5 validation attributes (<code>required</code>, <code>minlength</code>, <code>pattern</code>) without JavaScript.</p>
+          <pre><code>&lt;form action="/submit" method="POST"&gt;
+  &lt;label for="email"&gt;College Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" placeholder="name@college.edu" required /&gt;
+
+  &lt;label for="track"&gt;Track:&lt;/label&gt;
+  &lt;select id="track" name="track"&gt;
+    &lt;option value="frontend"&gt;Frontend (React)&lt;/option&gt;
+    &lt;option value="fullstack"&gt;Full Stack&lt;/option&gt;
+  &lt;/select&gt;
+
+  &lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>30 June 2026 — Semantic HTML5 &amp; Multimedia Embedding</h3>
+          <p><span class="label">Summary:</span> Replaced generic <code>&lt;div&gt;</code> wrappers with semantic landmarks (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) to improve SEO and screen-reader accessibility. Embedded <code>&lt;video&gt;</code>, <code>&lt;audio&gt;</code>, and <code>&lt;iframe&gt;</code> elements.</p>
+          <p><span class="label">Practical Output:</span> Built a complete semantic personal portfolio skeleton combining navigation, project cards, and a contact form.</p>
+        </article>
+      </section>
+
+      <!-- WEEK 2 -->
+      <section class="week-section">
+        <h2 class="week-title">Week 2: CSS3 Styling &amp; Responsive Layouts</h2>
+
+        <article class="day-card">
+          <h3>01 July 2026 — CSS3 Selectors, Specificity &amp; Units</h3>
+          <p><span class="label">Summary:</span> Practiced external stylesheet linking, cascade rules, selector specificity (inline &gt; ID &gt; class &gt; element), pseudo-classes (<code>:hover</code>, <code>:focus</code>, <code>:nth-child()</code>), CSS custom properties (<code>--var</code>), and relative sizing (<code>rem</code>, <code>em</code>, <code>%</code>, <code>vh</code>, <code>vw</code>).</p>
+          <pre><code>:root {
+  --primary: #2563eb;
+  --text-dark: #1e293b;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>02 July 2026 — CSS Box Model, Display &amp; Positioning</h3>
+          <p><span class="label">Summary:</span> Analyzed content, padding, border, and margin layers using Chrome DevTools. Standardized sizing with <code>box-sizing: border-box</code> and implemented <code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code>, and <code>sticky</code> positioning.</p>
+          <pre><code>*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>03 July 2026 — One-Dimensional Layouts with CSS Flexbox</h3>
+          <p><span class="label">Summary:</span> Mastered flex containers and items (<code>display: flex</code>, <code>flex-direction</code>, <code>justify-content</code>, <code>align-items</code>, <code>flex-wrap</code>, <code>gap</code>, <code>flex: 1</code>) to align navigation bars, center hero banners, and build equal-height cards.</p>
+          <pre><code>.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.card {
+  flex: 1 1 280px;
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>06 July 2026 — Two-Dimensional Layouts with CSS Grid</h3>
+          <p><span class="label">Summary:</span> Built structured multi-column dashboards and responsive image galleries using <code>display: grid</code>, <code>grid-template-columns</code>, <code>repeat(auto-fit, minmax())</code>, <code>fr</code> fractional units, and <code>gap</code>.</p>
+          <pre><code>.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>07 July 2026 — Responsive Media Queries &amp; Transitions</h3>
+          <p><span class="label">Summary:</span> Applied mobile-first breakpoints (<code>@media (min-width: 768px)</code> and <code>1024px</code>), smooth state transitions (<code>transition</code>), and <code>@keyframes</code> animations.</p>
+          <p><span class="label">Practical Output:</span> Completed a fully responsive multi-section landing page tested across mobile, tablet, and desktop viewports in DevTools.</p>
+        </article>
+      </section>
+
+      <!-- WEEK 3 -->
+      <section class="week-section">
+        <h2 class="week-title">Week 3: Core JavaScript (ES6+) &amp; DOM Manipulation</h2>
+
+        <article class="day-card">
+          <h3>08 July 2026 — JavaScript Fundamentals &amp; ES6+ Syntax</h3>
+          <p><span class="label">Summary:</span> Covered block-scoped variables (<code>let</code>, <code>const</code>), primitive vs. reference types, template literals, strict equality (<code>===</code>), ternary operators, and control flow (<code>if/else</code>, <code>switch</code>, <code>for</code>, <code>for...of</code>).</p>
+          <pre><code>const trainee = "Ishavdeep";
+const modules = ["HTML", "CSS", "JS", "React"];
+
+for (const mod of modules) {
+  console.log(`${trainee} is learning ${mod}`);
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>09 July 2026 — Functions, Scope &amp; Closures</h3>
+          <p><span class="label">Summary:</span> Wrote function declarations, arrow functions (<code>=&gt;</code>), default parameters, and lexical closures. Examined execution context, call stack behavior, and variable hoisting.</p>
+          <pre><code>const createCounter = () =&gt; {
+  let count = 0;
+  return () =&gt; ++count;
+};
+
+const nextId = createCounter();
+console.log(nextId()); // 1
+console.log(nextId()); // 2</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>10 July 2026 — Array Higher-Order Methods &amp; Object Destructuring</h3>
+          <p><span class="label">Summary:</span> Processed structured data using <code>.map()</code>, <code>.filter()</code>, <code>.reduce()</code>, and <code>.find()</code>. Simplified object and array access with destructuring and the spread operator (<code>...</code>).</p>
+          <pre><code>const tasks = [
+  { id: 1, title: "Setup Vite", done: true },
+  { id: 2, title: "Build Navbar", done: false }
+];
+
+const pendingTitles = tasks
+  .filter(({ done }) =&gt; !done)
+  .map(({ title }) =&gt; title);
+// ["Build Navbar"]</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>13 July 2026 — DOM Selection, Traversal &amp; Event Listeners</h3>
+          <p><span class="label">Summary:</span> Queried and updated DOM nodes dynamically (<code>querySelector</code>, <code>classList.toggle</code>, <code>createElement</code>, <code>appendChild</code>) and handled user interactions via event delegation (<code>addEventListener</code>).</p>
+          <pre><code>const toggleBtn = document.querySelector("#theme-btn");
+toggleBtn.addEventListener("click", () =&gt; {
+  document.body.classList.toggle("dark-mode");
+});</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>14 July 2026 — Client-Side Validation &amp; LocalStorage</h3>
+          <p><span class="label">Summary:</span> Implemented custom JavaScript form validation and persisted application state across browser refreshes using <code>localStorage</code> with <code>JSON.stringify()</code> and <code>JSON.parse()</code>.</p>
+          <p><span class="label">Practical Output:</span> Built a persistent To-Do task manager supporting add, complete, delete, and filter operations.</p>
+        </article>
+      </section>
+
+      <!-- WEEK 4 -->
+      <section class="week-section">
+        <h2 class="week-title">Week 4: Asynchronous JavaScript &amp; React.js Core</h2>
+
+        <article class="day-card">
+          <h3>15 July 2026 — Promises, Async/Await &amp; Fetch API</h3>
+          <p><span class="label">Summary:</span> Handled asynchronous network requests using Promises, <code>async/await</code>, and <code>try/catch/finally</code> blocks to fetch and render live JSON data from public REST APIs.</p>
+          <pre><code>async function fetchUsers() {
+  try {
+    const res = await fetch("https://jsonplaceholder.typicode.com/users");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const users = await res.json();
+    console.log(users.slice(0, 3));
+  } catch (err) {
+    console.error("Fetch failed:", err.message);
+  }
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>16 July 2026 — Introduction to React.js &amp; Vite Setup</h3>
+          <p><span class="label">Summary:</span> Learned Single Page Application (SPA) architecture, Virtual DOM diffing, and JSX syntax rules (<code>className</code>, camelCase attributes, single root/Fragment). Scaffolded a React project with Vite (<code>npm create vite@latest</code>).</p>
+          <pre><code>function WelcomeBanner() {
+  const batch = "June–July 2026";
+  return (
+    &lt;header className="banner"&gt;
+      &lt;h1&gt;React Training Workspace&lt;/h1&gt;
+      &lt;p&gt;Batch: {batch}&lt;/p&gt;
+    &lt;/header&gt;
+  );
+}
+export default WelcomeBanner;</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>17 July 2026 — Functional Components, Props &amp; List Rendering</h3>
+          <p><span class="label">Summary:</span> Decomposed UI into reusable functional components, passed read-only data via <code>props</code>, applied conditional rendering (<code>&amp;&amp;</code>, ternary), and mapped arrays into JSX lists with stable <code>key</code> attributes.</p>
+          <pre><code>function SkillBadge({ name, level }) {
+  return (
+    &lt;span className="badge"&gt;
+      {name} — &lt;strong&gt;{level}&lt;/strong&gt;
+    &lt;/span&gt;
+  );
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>20 July 2026 — State &amp; Side Effects (<code>useState</code> &amp; <code>useEffect</code>)</h3>
+          <p><span class="label">Summary:</span> Managed reactive component state with <code>useState</code>, built controlled form inputs, and synchronized external API calls and cleanup logic using <code>useEffect</code> dependency arrays.</p>
+          <pre><code>import { useState, useEffect } from "react";
+
+function QuoteBox() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() =&gt; {
+    document.title = `Clicks: ${count}`;
+  }, [count]);
+
+  return &lt;button onClick={() =&gt; setCount((c) =&gt; c + 1)}&gt;Clicked {count}&lt;/button&gt;;
+}</code></pre>
+        </article>
+
+        <article class="day-card">
+          <h3>21 July 2026 — Client-Side Routing with React Router</h3>
+          <p><span class="label">Summary:</span> Configured multi-view navigation without full page reloads using <code>react-router-dom</code> (<code>BrowserRouter</code>, <code>Routes</code>, <code>Route</code>, <code>NavLink</code>, and <code>useParams</code>).</p>
+          <pre><code>import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+
+function App() {
+  return (
+    &lt;BrowserRouter&gt;
+      &lt;nav&gt;
+        &lt;Link to="/"&gt;Home&lt;/Link&gt; | &lt;Link to="/projects"&gt;Projects&lt;/Link&gt;
+      &lt;/nav&gt;
+      &lt;Routes&gt;
+        &lt;Route path="/" element={&lt;Home /&gt;} /&gt;
+        &lt;Route path="/projects" element={&lt;Projects /&gt;} /&gt;
+      &lt;/Routes&gt;
+    &lt;/BrowserRouter&gt;
+  );
+}</code></pre>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
